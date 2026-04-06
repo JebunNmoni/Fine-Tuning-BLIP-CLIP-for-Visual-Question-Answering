@@ -1,0 +1,22 @@
+{
+  "blip": {
+    "accuracy": 0.00401,
+    "f1_macro": 0.003805,
+    "f1_weighted": 0.004246,
+    "bleu1": 0.01068,
+    "bleu2": 0.004733,
+    "bleu4": 0.0,
+    "num_samples": 2494,
+    "num_correct": 10
+  },
+  "clip": {
+    "accuracy": 0.003609,
+    "f1_macro": 0.002339,
+    "f1_weighted": 0.003983,
+    "bleu1": 0.01029,
+    "bleu2": 0.004659,
+    "bleu4": 0.0,
+    "num_samples": 2494,
+    "num_correct": 9
+  }
+}

@@ -1,0 +1,501 @@
+image_id,question,predicted,ground_truth,correct,latency_ms
+image399,what is the colour of the bag on the chair,air_conditioner,pink,0,0.33
+image1341,what is at the right bottom,pool_ball,table,0,0.33
+image1320,what are found on the rack,dish_rack,toy,0,0.33
+image529,what is left of printer,bottle_of_listerine,mirror,0,0.33
+image201,what is the colour of television,bottle_of_liquid,black,0,0.33
+image1439,what is on the dining table,game_table,ornamental_plant,0,0.33
+image477,what is the ball on the table,ball,basketball,0,0.33
+image1362,how many drawers are there,food_wrapped_on_a_tray,4,0,0.33
+image838,what is on the left side of the sink,bar_of_soap,towel,0,0.33
+image73,what is on the bed,bunk_bed,comforter,0,0.33
+image384,what is in front of the chair,cardboard_sheet,table,0,0.33
+image343,what is colour of the shelf on the top,bar_of_soap,black,0,0.33
+image721,what is on the right side of the tap,notecards,cup,0,0.33
+image60,what are the objects in the bed,bed,hair_brush,0,0.33
+image169,how many televisions are there,television,1,0,0.33
+image1381,what in on the table,food_wrapped_on_a_tray,candelabra,0,0.33
+image515,what is behind the bed,dog_bed,curtain,0,0.33
+image357,what is the colour of the plant,bottle_of_liquid,green,0,0.33
+image1023,what is present to the right of the table,bottle_of_liquid,room_divider,0,0.33
+image1218,what is hanged in front of the door,bottle_of_hand_wash_liquid,curtain,0,0.33
+image1173,what is behind the chair,napkin_holder,table,0,0.33
+image408,what is beneath the table,food_wrapped_on_a_tray,garbage_bin,0,0.33
+image434,what object is in the room,room_divider,table,0,0.33
+image1326,how many flags are visible,food_wrapped_on_a_tray,1,0,0.33
+image1363,what is the colour of the chair,banana,red,0,0.33
+image1437,what is seen on the dining table,game_table,ornamental_plant,0,0.33
+image876,what is the object on the floor in front of the cabinet,bottle_of_liquid,garbage_bin,0,0.33
+image898,how many drawers are there,food_wrapped_on_a_tray,4,0,0.33
+image1373,what is on the table,game_table,book,0,0.33
+image392,what is on the left side of the books,book,remote_control,0,0.33
+image632,how many chairs are there,cleaner,4,0,0.33
+image916,what is the object in the right top of the lamp shade,bar_of_soap,photo,0,0.33
+image1317,what is in front of the sofa,bar_of_soap,television,0,0.33
+image408,what is on the left side of the stool,bottle_of_hand_wash_liquid,stand,0,0.33
+image1097,what is on the right side of the table,bar_of_soap,bed,0,0.33
+image540,what are the objects on the bed,bed,blanket,0,0.33
+image1423,what is in the cupboard,board,decorative_plate,0,0.33
+image694,what is the colour of the towel,bar_of_soap,white,0,0.33
+image88,what is the object kept close to the wall,wall_decoration,clock,0,0.33
+image1061,what is on the right side of the table,bottle_of_hand_wash_liquid,door,0,0.33
+image461,what is in between the ornamental plants,tricycle,tissue_box,0,0.33
+image1426,what are the white objects,food_wrapped_on_a_tray,chair,0,0.33
+image1051,what are hanged above the laundry basket,hat,clothes,0,0.33
+image1066,what are the things found near the table,game_table,container,0,0.33
+image1111,what is found below the mirror,carton,table,0,0.33
+image1272,what is object is to the right of the sofa near the wall,bar_of_soap,indoor_fountain,0,0.33
+image280,what is on the bed,bed,toy,0,0.33
+image958,what is on the right side of the blinds,bottle_of_hand_wash_liquid,decorative_item,0,0.33
+image438,what is on the desk,hat,doll_house,0,0.33
+image679,what is in front of the glass,window,towel,0,0.33
+image580,what is on the right side of the curtains,bar_of_soap,picture,0,0.33
+image25,how many stacks of paper are there on the table,door_knob,2,0,0.33
+image471,what is behind the monitor,hat,printer,0,0.33
+image720,what is the object above the counter,food_wrapped_on_a_tray,mirror,0,0.33
+image869,how many photos are in the wall,hot_water_heater,9,0,0.33
+image124,what is on the left of kitchen island,bar_of_soap,tupperware,0,0.33
+image1039,what is present in the room on the right side,hat,slide,0,0.33
+image501,what is the colour of the curtain,bottle_of_listerine,blue,0,0.33
+image973,what is found to the left side of the lamp,bar_of_soap,door,0,0.33
+image1440,what are stuck on the wall,hat,photo,0,0.33
+image1113,what is the colour of the object on the television,cd_disc,pink,0,0.33
+image1063,what is the largest object,food_wrapped_on_a_tray,bed,0,0.33
+image1400,what is behind the chair,baby_chair,mirror,0,0.33
+image996,what objects are found on the bed,bunk_bed,doll,0,0.33
+image566,what is in front of refridgerator,ornamental_item,person,0,0.33
+image470,what is the colour of the shirt the person is wearing,curtain,white,0,0.33
+image854,how many knobs are there,drawer_knob,6,0,0.33
+image990,what objects are found on the top row of the toys shelf,bottle_of_listerine,books,0,0.33
+image685,what is on the right side of the toilet,bottle_of_listerine,tissue_roll,0,0.33
+image1418,what is on the floor,hooks,rug,0,0.33
+image596,what is the object behind the table close to the wall,game_table,window,0,0.33
+image953,what is the largest object,food_wrapped_on_a_tray,bed,0,0.33
+image1202,what is found on the sofa,bottle_of_liquid,pillow,0,0.33
+image809,what is the colour of the picture on the wall,bottle_of_listerine,red,0,0.33
+image64,what is the object behind the cot and the table,game_table,room_divider,0,0.33
+image352,what is in front of the sofas,bar_of_soap,table,0,0.33
+image290,how manu blue chair are there,air_vent,8,0,0.33
+image686,what are found on the bottom left of the outside of the shower room,bottle_of_liquid,drawer,0,0.33
+image56,how many doors does the night stand have,door_frame,3,0,0.33
+image422,what is on the left side of the sofa,bottle_of_listerine,foosball_table,0,0.33
+image45,what color is the hair brush,air_conditioner,pink,0,0.33
+image117,what is the object stuck close to the wall,food_wrapped_on_a_tray,wall_decoration,0,0.33
+image472,how many doors does the bookshelf have,air_vent,4,0,0.33
+image1447,what is in front of the photo,bottle_of_listerine,cabinet,0,0.33
+image172,what is on the table between the dark brown armchairs,air_conditioner,paper,0,0.33
+image972,what are found on the bed,bunk_bed,pillow,0,0.33
+image622,what is below the table,food_wrapped_on_a_tray,box,0,0.33
+image13,how many white monitors are there,monitor,1,0,0.33
+image613,what is on the shelf,toy_shelf,decorative_item,0,0.33
+image591,what is the object on the floor in front of the wall,bottle_of_listerine,cabinet,0,0.33
+image418,what is on the right side of the bed,bed,table,0,0.33
+image697,how many drawer knobs are there,drawer_knob,10,0,0.33
+image490,how many chairs are visible,baby_chair,2,0,0.33
+image143,what is the colour of the food inside the bottle,bar_of_soap,red,0,0.33
+image1320,what is on the right side of the chair,bar_of_soap,blinds,0,0.33
+image653,what is at the right most part,bottle,bathtub,0,0.33
+image508,what color is the bathroom mat on the floor,floor_mat,red,0,0.33
+image1376,what is stuck on the wall,blender,wall_decoration,0,0.33
+image598,how many sofas are there,bottle_of_listerine,2,0,0.33
+image1399,what is at the right top,hat,chandelier,0,0.33
+image436,what is on the right side of the toy,bottle_of_hand_wash_liquid,table,0,0.33
+image500,what is on the flush tank,pen_box,tissue_box,0,0.33
+image759,how many cupboards are there,cork_board,5,0,0.33
+image1150,what is the colour of the mat,bottle_of_liquid,blue,0,0.33
+image254,what is the colour of wall,bar_of_soap,white,0,0.33
+image516,how many lamps are there,lamp,2,0,0.33
+image1244,what is the colour of the table,bar_of_soap,green,0,0.33
+image98,what is on the left side table,fireplace,stool,0,0.33
+image528,what is the red object on the table,game_table,bottle,0,0.33
+image1114,what is found on the bed,bed_sheets,remote_control,0,0.33
+image1380,what is the colour of the chair,bar_of_soap,blue,0,0.33
+image454,what is beneath the chair,baby_chair,machine,0,0.33
+image1366,what are stuck on the wall,wall_decoration,photo,0,0.33
+image986,what is behind the bed,dog_bed,bookshelf,0,0.33
+image252,what color is the roll of paper towels,bar_of_soap,1,0,0.33
+image1352,how many chairs are there,pillow,7,0,0.33
+image1430,what is the colour of the clothes on the table,bottle_of_hand_wash_liquid,green,0,0.33
+image1295,what is seen on the mirror reflection,mirror,chair,0,0.33
+image1087,what is hanged on the wall,hat,photo,0,0.33
+image1259,what is at the left bottom,hat,sofa,0,0.33
+image136,what is above the stove,hat,microwave,0,0.33
+image1055,what is on the right side of the drawer table,bottle_of_listerine,bunk_bed,0,0.33
+image910,what is on the right side of the curtain,cooking_pot_cover,blinds,0,0.33
+image886,what is found to the right side of the flour mixer,bar_of_soap,faucet,0,0.33
+image510,what is on the left side of the bathtub,bottle_of_liquid,radio,0,0.33
+image497,what is on the drawer,drawer,toiletries,0,0.33
+image292,how many toy boxes are under the table close to the wall,cable_box,6,0,0.33
+image867,how many doors are found,door,2,0,0.33
+image724,what is placed near the sink,hat,hand_sanitizer,0,0.34
+image1317,what is beneath the blinds,hat,treadmill,0,0.34
+image88,what is on the ceiling,door_frame,pipe,0,0.34
+image39,how many black objests are there on the table,food_wrapped_on_a_tray,1,0,0.34
+image1069,what is on the container,food_wrapped_on_a_tray,bag,0,0.34
+image1431,what is behind the chair,baby_chair,window,0,0.34
+image350,which instrument with keys is used to play music,sheet_music,piano,0,0.34
+image1006,what is on the left side of the bed,telephone,lamp,0,0.34
+image1119,how many chairs are there,baby_chair,2,0,0.34
+image1012,what is on the left side of the garbage bin,bean_bag,ironing_board,0,0.34
+image701,what is beneath the books,book,tissue_roll,0,0.34
+image275,what is in front of table,bar_of_soap,door,0,0.34
+image749,what is in front of the monitor,bottle_of_liquid,chair,0,0.34
+image982,what are the objects on the table,game_table,books,0,0.34
+image959,what is on the wall,food_wrapped_on_a_tray,wall_decoration,0,0.34
+image477,what is behind the sofa,bottle_of_hand_wash_liquid,blinds,0,0.34
+image586,how many chair are,doll,2,0,0.34
+image605,what is the object on the floor in front of the table,bottle_of_hand_wash_liquid,chair,0,0.34
+image1125,what is at the right side of the bed,bottle_of_hand_wash_liquid,toys_rack,0,0.34
+image1062,what are the things on the cabinet,bin,vase,0,0.34
+image722,what is in front of bathtub,bottle_of_liquid,toilet,0,0.34
+image3,what is behind the tape,tape,book,0,0.34
+image729,what color is the towel,exit_sign,white,0,0.34
+image575,what is the object close to the counter,food_wrapped_on_a_tray,sink,0,0.34
+image1348,what is on the table,food_wrapped_on_a_tray,vase,0,0.34
+image828,what objects are found under the storage rack,dog_cage,toaster,0,0.34
+image87,what are the colours that are predominant,red,brown,0,0.34
+image285,what is the most colorful object in this picture,13,rug,0,0.34
+image336,what is to the right of the computer,pink,printer,0,0.34
+image447,how many plastic boxes are there,cable_box,2,0,0.34
+image49,how many blue electronic tooth brushes are there,hair_brush,1,0,0.34
+image333,what sign is visible on the computer,computer,window,0,0.34
+image817,what is beneath the bookshelf,magazine,microwave,0,0.34
+image442,what to the left of the cupboard,board,toy_shelf,0,0.34
+image974,what is on the right side of the bed,eggplant,night_stand,0,0.34
+image1376,how many chairs are there,air_vent,8,0,0.34
+image923,what is found on the cabinet,telescope,clock,0,0.34
+image571,what is in front of refridgerator,bottle_of_hand_wash_liquid,garbage_bin,0,0.34
+image651,what are the objects found on sink,shirts_in_hanger,toothpaste,0,0.34
+image350,what is behind the tricycle,shirts_in_hanger,window,0,0.34
+image113,what are the objects on the shelves,food_wrapped_on_a_tray,books,0,0.34
+image202,what is on the sofa,bottle_of_listerine,pillow,0,0.34
+image12,what are the objects on the counter table,foosball_table,stapler,0,0.34
+image576,what is the object in the knife rack,clothing_drying_rack,knife,0,0.34
+image597,what is behind the door,door_knob,table,0,0.34
+image1342,what are the objects on the table,foosball_table,decoration_item,0,0.34
+image1013,what is kept in the right side,shirts_in_hanger,lamp,0,0.34
+image1083,what is the object on the sofa,bar_of_soap,pillow,0,0.34
+image611,which object is below the mouse,mouse,mouse_pad,0,0.34
+image1366,what is seen in the inner room,hat,cabinet,0,0.34
+image23,what is on the left of the poster board,bar_of_soap,coat_hanger,0,0.34
+image972,what object is found on the top of the cabinet,bottle_of_liquid,lamp,0,0.34
+image1,what is the object that is right of the black garbage bin and left of the gray garbage bin,bar_of_soap,chair,0,0.34
+image1305,what is in front of the wall on the left side,bottle_of_hand_wash_liquid,table,0,0.34
+image156,what is on the top of the fan coil,bar_of_soap,book,0,0.34
+image1399,what is the colour of the wall,bar_of_soap,green,0,0.34
+image450,what is the object close to the wall,food_wrapped_on_a_tray,poster_board,0,0.34
+image448,what is on left most side on the table,coffee_table,towel,0,0.34
+image625,what is in front of the computer,bottle_of_liquid,laptop,0,0.34
+image920,what objects are found in the right of the bed,bottle_of_hand_wash_liquid,toy_doll,0,0.34
+image590,what is the mat on the floor,food_wrapped_on_a_tray,floor_mat,0,0.34
+image557,what is on the right side of the monitor,bar_of_soap,paper,0,0.34
+image874,what is the object on the tissue handle,hand_fan,tissue,0,0.34
+image986,what is the object close to the wall above the table,coffee_table,whiteboard,0,0.34
+image5,what is left of the kitchen,bottle_of_hand_wash_liquid,whiteboard,0,0.36
+image1256,what is on the wall,food_wrapped_on_a_tray,framed_certificate,0,0.36
+image193,what is in front of the wall,bottle_of_listerine,television,0,0.36
+image819,how many monitors are there,monitor,1,0,0.36
+image892,what is the object close to the counter,food_wrapped_on_a_tray,stove,0,0.36
+image865,what object is near the garbage bin,bag,refridgerator,0,0.36
+image9,how many cobalt garbage bin are there,cloth_bag,1,0,0.36
+image1274,what is on the sofa,bar_of_soap,pillow,0,0.36
+image743,what is the object close to the counter,hat,sink,0,0.36
+image586,what is above the shelf,hat,hanger,0,0.36
+image1037,what is kept on the left side of the table and shelf,bar_of_soap,books,0,0.36
+image497,what is behind the table,food_wrapped_on_a_tray,window,0,0.36
+image996,what is on the night stand on the right side of the bed,bar_of_soap,lamp,0,0.36
+image1346,what is above the table,food_wrapped_on_a_tray,chandelier,0,0.36
+image633,what is on the right corner of the table,bottle_of_hand_wash_liquid,backpack,0,0.36
+image657,how many containers found,kitchen_utensil,3,0,0.36
+image1428,what is to the right of the dining table,bottle_of_listerine,cabinet,0,0.36
+image550,what color is the paper towel holder on the dining table,coffee_table,brown,0,0.36
+image410,what is the colour of the garbage bin,bin,black,0,0.36
+image308,what is on the table,foosball_table,bag,0,0.36
+image73,how many pictures are there on the wall,wall_decoration,3,0,0.36
+image1119,what is on the table,foosball_table,bowl,0,0.36
+image814,how many drawer handles are there,dish_brush,12,0,0.36
+image619,what is the colour of the vase,bottle_of_liquid,pink,0,0.36
+image840,what is on the right side of the coffee machine,bottle_of_listerine,cup,0,0.36
+image207,how many frames are on the wall of the kitchen,bar_of_soap,2,0,0.36
+image1324,what is on the table in front of the blinds,blinds,lamp,0,0.36
+image147,what is the colour of the tv,bottle_of_liquid,black,0,0.36
+image1156,what is the object on the floor in front of the wall,bar_of_soap,bed,0,0.36
+image453,what is in front of the clock,bottle_of_liquid,business_cards,0,0.36
+image372,what is on the table,foosball_table,newspapers,0,0.36
+image63,what are the objects in the cabinets,garbage_bin,computer,0,0.36
+image618,what is the largest object,hat,sofa,0,0.36
+image1146,what is the colour of the doll house,water_carboy,red,0,0.36
+image1040,what is the object on the floor in front of the wall,bottle_of_hand_wash_liquid,bed,0,0.36
+image123,what is the object above the shelves close to the wall,toothbrush_holder,blackboard,0,0.36
+image1138,where is the television placed,television,tv_stand,0,0.36
+image1096,what is on the right side of the lamp,bottle_of_listerine,tissue_box,0,0.36
+image759,what is on the right side of the tissue roll,staple_remover,basket,0,0.36
+image520,what is the object on the stool,roll_of_paper_towels,fan,0,0.36
+image1063,what is on the left side,food_wrapped_on_a_tray,speaker,0,0.36
+image679,what is the object close to the counter,food_wrapped_on_a_tray,sink,0,0.36
+image1441,what is on the shelf,toy_shelf,picture,0,0.36
+image1449,what is at the opposite side of the dining table,bottle_of_hand_wash_liquid,decoration_item,0,0.36
+image1347,what is on the rigt side of the bottle,bottle,paper,0,0.36
+image687,what is on the left side of the towel on the table,16,bottle,0,0.36
+image252,what is right of sink,bottle_of_liquid,vessel_set,0,0.36
+image522,what is in front of bed,clock,door,0,0.36
+image1303,what object is on the wall in the left side,hat,air_vent,0,0.36
+image848,what is the object close to the counter,counter,stove,0,0.36
+image423,what is above the drawers,hat,television,0,0.36
+image1078,what is the object close to the wall,food_wrapped_on_a_tray,picture,0,0.36
+image492,what is the big white object in the right side,id_card,ironing_board,0,0.36
+image135,what is below the vegetables,game_table,cutting_board,0,0.36
+image872,how many towels are there,roll_of_paper_towels,2,0,0.36
+image1020,how many pillows are there,food_wrapped_on_a_tray,2,0,0.36
+image1357,what is in front of the photo,bottle_of_hand_wash_liquid,table,0,0.36
+image920,how many windows are there,food_wrapped_on_a_tray,2,0,0.36
+image611,what is on the right side of the keyboard,bar_of_soap,mouse,0,0.36
+image1133,how many pillows are there on the bed,bed,2,0,0.36
+image670,what is on the right side of the cream tube,bottle_of_liquid,tissue_box,0,0.36
+image671,what is above the tissue box,box_of_paper,mirror,0,0.36
+image507,what is above the sink,hat,bottle_of_liquid,0,0.36
+image318,what is on the brown board on the wall,brown,paper,0,0.36
+image399,what is in front of the shelf,bar_of_soap,chair,0,0.31
+image12,how many doors are there in the room,vase,5,0,0.31
+image139,what is near the toaster oven,toaster,bread,0,0.31
+image980,what is on the left side of the television,bar_of_soap,piano,0,0.31
+image30,what is in front of of monitor,bottle_of_liquid,chair,0,0.31
+image781,what is the colour of bag,bar_of_soap,black,0,0.31
+image105,how many stools are there,food_wrapped_on_a_tray,2,0,0.31
+image693,how many towels are hanged,paper_towel,3,0,0.31
+image961,what is the object found in the table near the bed,bed,toy,0,0.31
+image70,what is on the left side of the bed,bar_of_soap,night_stand,0,0.31
+image723,what is the object on the floor in front of the wall,bar_of_soap,toilet,0,0.31
+image1122,what is behind the yellow table,food_wrapped_on_a_tray,ladder,0,0.31
+image1185,what is found near the bed,sticker,ball,0,0.31
+image785,what is the object close to the counter,counter,stove,0,0.31
+image640,what kind of table is on the right side of the room,bottle_of_liquid,ping_pong_table,0,0.31
+image526,what is largest object,decorative_item,shelves,0,0.31
+image1212,what is to the right of the piano,shoe_hanger,table,0,0.31
+image1157,what is hanged behind the tent,food_wrapped_on_a_tray,curtain,0,0.31
+image889,what is on the right side of the refrigerator,bottle_of_hand_wash_liquid,oven,0,0.31
+image77,what is in the corner of the wall on the left sight of the blinds,bottle_of_liquid,bookshelf,0,0.31
+image820,what is on the left side of the stove,chart_roll,bowl,0,0.31
+image1355,what is stuck on the wall,wall,photo,0,0.31
+image11,what color is the fax machine below the paper rack in front of the wall on the top of the cabinet,bin,white,0,0.31
+image1023,what is hung on the wall near the window,hat,wall_decoration,0,0.31
+image950,what is to the left of the bed on the bag,bar_of_soap,bean_bag,0,0.31
+image232,what is placed on the sofa,bottle_of_listerine,pillow,0,0.31
+image126,what is stuck on the refridgerator,telephone_cord,photo,0,0.31
+image1237,what are the things on the cabinet,food_wrapped_on_a_tray,books,0,0.31
+image684,what is on the right side of the sink,exit_sign,towel,0,0.31
+image62,what are the objects on the table,flatbed_scanner,cleaner,0,0.31
+image423,what is near the table,game_table,plastic_toy_container,0,0.31
+image937,what is the colour of the bed sheet,dog_bowl,pink,0,0.31
+image428,what is near the chair,air_vent,excercise_machine,0,0.31
+image2,how many white objects in this picture,shirts_in_hanger,9,0,0.31
+image39,how many chairs are away from table,chair,2,0,0.31
+image802,what is the thing found below the right side window,id_card,faucet,0,0.31
+image292,what is left of table,bottle_of_liquid,door,0,0.31
+image1009,what is piled in the left bottom corner,sink_protector,bed_sheets,0,0.31
+image572,what is on the stove,stove,utensil,0,0.31
+image940,what is on the window,window,window_cover,0,0.31
+image1026,what is the object close to the wall,wall_decoration,photo,0,0.31
+image1094,what are found on the table,food_wrapped_on_a_tray,lamp,0,0.31
+image836,what is above the table,coffee_table,light,0,0.31
+image1345,what is at the left bottom,pen_box,chair,0,0.31
+image693,what is the object close to the floor left of the wall,bottle_of_liquid,toilet,0,0.31
+image670,how many faucet handles are there,faucet_handle,2,0,0.31
+image1238,how many tables are there,foosball_table,4,0,0.31
+image585,what is in front of the monitor,bottle_of_liquid,paper,0,0.31
+image564,what is behind the door,door_lock,table,0,0.31
+image657,what is on the left side of the bottle of liquid,bar_of_soap,tissue_box,0,0.31
+image925,how many drawers are there,drawer_knob,5,0,0.31
+image781,what is the colour of revolving chair,bar_of_soap,black,0,0.31
+image1129,what is the object on the floor right of the bed,bar_of_soap,stool,0,0.31
+image431,what is on the right side of the xbox,counter,guitar,0,0.31
+image928,what is the object on the floor right of the bed,bottle_of_hand_wash_liquid,garbage_bin,0,0.31
+image730,what is on the left side of the toilet,toilet_brush,tissue_roll,0,0.31
+image985,what object is found before the left side wall,hat,television,0,0.31
+image51,what is between two dark brown and beige couches,hat,bookshelf,0,0.31
+image1089,what is in front of the blinds,blinds,keyboard,0,0.31
+image1170,what is on the right side of the chair,air_conditioner,bookshelf,0,0.31
+image960,what object is found on the right side,food_wrapped_on_a_tray,lamp,0,0.31
+image1440,what is on the left side of the candle holder,bottle_of_liquid,box,0,0.31
+image1048,what is on the night stand,cap_stand,lamp,0,0.31
+image13,how many blades in table fan,mattress,3,0,0.31
+image508,what is to right of garbage bin,bean_bag,toilet,0,0.36
+image1196,what is in front of the window,bottle_of_listerine,bed,0,0.36
+image812,what is on the left side of the shelf,bottle_of_listerine,microwave,0,0.36
+image132,what are the objects on the counter,counter,tissue,0,0.36
+image542,how many shelves does the bookcase have,router,4,0,0.36
+image1355,what is to the right of the photo,bottle_of_hand_wash_liquid,window,0,0.36
+image380,what is the biggest object on the table,microwave,book,0,0.36
+image1219,what is in front of the window,bottle_of_liquid,table,0,0.36
+image75,what is the largest object,hat,cabinet,0,0.36
+image666,what is stuck to the right side of the mirror,fire_extinguisher,photo,0,0.36
+image1373,what is on the right side wall,id_card,framed_certificate,0,0.36
+image908,what is beneath the sink,folders,drawer,0,0.36
+image582,what is on the table,coffee_table,head_phones,0,0.36
+image54,what is the object right of the wall divider,bottle_of_hand_wash_liquid,garbage_bin,0,0.36
+image1428,what are the things on the cabinet,food_wrapped_on_a_tray,candelabra,0,0.36
+image153,what is on the window seater,food_wrapped_on_a_tray,paper_rack,0,0.36
+image271,what is colour of black board,dvd,black,0,0.36
+image613,what is the object close to the wall,wall,poster_board,0,0.36
+image614,what is the object close to the wall,wall,poster_board,0,0.36
+image112,what is the object on the counter to the left and right of the monitors,bottle_of_hand_wash_liquid,box,0,0.36
+image575,what is the largest object,food_wrapped_on_a_tray,refridgerator,0,0.36
+image882,how many burner knobs are there,vessel_set,6,0,0.36
+image850,what is in front of the table,ball,chair,0,0.36
+image958,what is found on the table,game_table,lamp,0,0.36
+image432,what color is the kitchen counter,kitchen_island,red,0,0.36
+image1283,what is at the right bottom corner,hat,table,0,0.36
+image1209,what is beneath the piano,hand_weight,piano_bench,0,0.36
+image1252,what is the largest object,hat,sofa,0,0.36
+image33,what colors are the writings on the whiteboard,papers,red,0,0.36
+image58,how many objects are there on the wall,food_wrapped_on_a_tray,1,0,0.36
+image426,what is above the pool table,hangers,light,0,0.36
+image68,what are kept on the floor on the left side of the cabinet,green_screen,bag,0,0.36
+image1418,how many chairs are there around the table,chair,6,0,0.36
+image577,what color is the cabinet above the kitchen counter,bin,brown,0,0.36
+image1192,what object is found on the top of the bed,bar_of_soap,remote_control,0,0.36
+image309,which objects are used in this room to show the world,9,globe,0,0.36
+image1447,what are around the dining table,food_wrapped_on_a_tray,chair,0,0.36
+image610,what is on the right side of the paper holder,book_holder,briefcase,0,0.36
+image1425,what is in front of the sofa,bottle_of_listerine,table,0,0.36
+image1381,what are around the table,food_wrapped_on_a_tray,chair,0,0.36
+image1261,what is on the right side,food_wrapped_on_a_tray,table,0,0.36
+image797,what is stuck on the wall,wall,photo,0,0.36
+image81,what are the objects on the bed,plastic_bowl,pillow,0,0.36
+image1439,what is beneath the flower vase,hat,clothes,0,0.36
+image1418,what is on the either side of the wall decoration,bottle_of_listerine,curtain,0,0.36
+image109,what is the object on the floor close to the counter,shirts_in_hanger,trolley,0,0.36
+image150,how many wall decorations are there,decoration_item,3,0,0.36
+image740,what is the colour of screen,bottle_of_listerine,red,0,0.36
+image1091,what are stuck on the wall,wall,decoration_item,0,0.36
+image411,what is on the right side of the basket,basket,plate,0,0.36
+image1134,what is the object under the table,food_wrapped_on_a_tray,chair,0,0.36
+image47,what is left side of the curtain,bar_of_soap,towel,0,0.36
+image432,what is in front of the kitchen island,bar_of_soap,chair,0,0.36
+image100,what is the object hanging on the hangers,coat_hanger,jacket,0,0.36
+image1268,what is at the left side,food_wrapped_on_a_tray,television,0,0.36
+image290,how many rolling chairs are in this picture,air_conditioner,1,0,0.36
+image749,how many cupboards are there,cutting_board,4,0,0.36
+image880,what is the colour of the light,bottle_of_hand_wash_liquid,white,0,0.36
+image819,what is the object on the counter in the corner,counter,microwave,0,0.36
+image1068,what is the object on the blue box,cable_box,bag,0,0.36
+image965,what is on the night stand,cloth_drying_stand,book,0,0.36
+image1187,how many lamps are there,lamp,2,0,0.36
+image101,how many stands of cup are there,14,2,0,0.36
+image819,what is the object below the counter,food_wrapped_on_a_tray,cabinet,0,0.36
+image996,what is the object on the floor right of the bed,bed_sheets,stool,0,0.43
+image1183,what is the colour of the object near the bed,bottle_of_hand_wash_liquid,pink,0,0.43
+image1254,what is stuck on the wall behind the piano,wooden_planks,mirror,0,0.43
+image23,what is the object on the top right of the brown corck board,bottle_of_liquid,clock,0,0.43
+image883,what is the object below the counter,hat,cabinet,0,0.43
+image98,how many shelves are there in the rack which is in front,dish_rack,3,0,0.43
+image1017,what is the colour of the blinds,blinds,white,0,0.43
+image986,how many chairs are there,air_conditioner,1,0,0.43
+image1023,what is on the table,foosball_table,lamp,0,0.43
+image104,what is in the left,pencil_holder,bookshelf,0,0.43
+image4,what are the things on the table,foosball_table,laptop,0,0.43
+image1301,what is on the desk,hat,monitor,0,0.43
+image750,how many apples are there,plastic_tray,3,0,0.43
+image74,what is behind the bed,bunk_bed,curtain,0,0.43
+image1238,what is on the table,jersey,ashtray,0,0.43
+image1075,what is on the right side of the night stand,bottle_of_listerine,curtain,0,0.43
+image110,what is in front of the cupboard,bottle_of_liquid,stand,0,0.43
+image450,how many tape dispensers are on the cabinet below the brown board,bin,3,0,0.43
+image8,what is on the wall below the clock on the left side of the green curtain and on the right side of the gray door,video_game,telephone,0,0.43
+image2,what is to the left of sink,bottle_of_listerine,stove,0,0.43
+image19,how many mauve swivel chairs are there,air_conditioner,1,0,0.43
+image222,what is the colour of the walls,bar_of_soap,white,0,0.43
+image738,how many bottles of liquid are there,bottle_of_liquid,3,0,0.43
+image1260,what is the object close to the wall right and left of the cabinet,bottle_of_liquid,television,0,0.43
+image214,what is placed above the microwave,ornamental_item,coffee_machine,0,0.43
+image848,what is the object below the counter,counter,dishwasher,0,0.43
+image560,what is on top of oven,bottle_of_listerine,basket,0,0.43
+image42,what color is the wall behind the cable outlets below the whiteboards,board,gray,0,0.43
+image892,what is the object close to the counter,food_wrapped_on_a_tray,stove,0,0.43
+image497,what is on the left side of the table,bottle_of_listerine,curtain,0,0.43
+image737,what is the object close to the door,door,door_knob,0,0.43
+image9,what is the object kept inside the file container that is kept above the file stand,container_of_skin_cream,file,0,0.43
+image473,how many tables are there,foosball_table,3,0,0.43
+image1275,what is in front of the sofa,bottle_of_hand_wash_liquid,table,0,0.43
+image1288,what is behind the sofa,bottle_of_hand_wash_liquid,cabinet,0,0.43
+image416,what is above the switch board,board,light,0,0.43
+image669,what is the object found on the right top,glass_box,light_switch,0,0.43
+image988,what is the object on the bed,bed_sheets,pillow,0,0.43
+image1143,what is on the left side of the bag,bag,pillow,0,0.43
+image38,what is the object left of the table,bottle_of_hand_wash_liquid,room_divider,0,0.43
+image441,what is above the cupboard,cork_board,decorative_item,0,0.43
+image207,what is to the right of bookshelf,clothing_hanger,picture,0,0.43
+image398,what is the big white object in the right side of the brown bed,head_phone,pillow,0,0.43
+image1304,what is found on the table,food_wrapped_on_a_tray,vase,0,0.43
+image1180,what is at the right side of the door,clothing_iron,cabinet,0,0.43
+image738,what is the object on the floor left of the sink,bar_of_soap,toilet,0,0.43
+image422,how many frames are on the wall close to the window,door_frame,6,0,0.43
+image634,what is to the left of the computer behind the girl,2,papers,0,0.43
+image667,what is the curtain colour,yellow,white,0,0.43
+image21,what is to the right of phone,bottle_of_listerine,paper,0,0.43
+image825,what is found at the left side of the window,bar_of_soap,storage_rack,0,0.43
+image77,what is beneath the blinds,blinds,air_conditioner,0,0.43
+image1190,how many circular shaped pictures are there,food_wrapped_on_a_tray,2,0,0.43
+image219,what is in front of the window,bar_of_soap,chair,0,0.43
+image969,what is on the right side of the blinds,bar_of_soap,picture,0,0.43
+image1106,what is the object close to the door,paper_holder,door_knob,0,0.43
+image135,what is behind the oil container,file_container,vegetable,0,0.43
+image742,what are the most frequent colors in this bathroom,clothing_iron,white,0,0.43
+image930,what is the colour of the pillow,bar_of_soap,red,0,0.43
+image960,what is on the right side of the curtains,bar_of_soap,television,0,0.43
+image863,what is the object found on the table,food_wrapped_on_a_tray,toy,0,0.43
+image23,how many sticky notes are there on the poster board,board,2,0,0.43
+image32,what is the object in front of the corner wall,bar_of_soap,water_dispenser,0,0.43
+image460,how many drawers does the shelf have,drawer_knob,4,0,0.43
+image303,what is on the table,food_wrapped_on_a_tray,tissue_box,0,0.31
+image1221,what is on the floor before television,brick,wire,0,0.31
+image978,what is the colour of the lamp,13,black,0,0.31
+image557,what is right in front of the blinds,bottle_of_liquid,cordless_phone,0,0.31
+image1288,what are the objects on the table,foosball_table,books,0,0.31
+image1322,what is in front of the cabinet,bottle_of_hand_wash_liquid,sofa,0,0.31
+image1087,what is on the wall,whiteboard,picture,0,0.31
+image1219,what are found near the table,coffee_table,chair,0,0.31
+image338,what color is the garbage bin,cloth_bag,blue,0,0.31
+image1344,what is on the wall,wall_decoration,picture,0,0.31
+image173,what is on the cot,hat,bed,0,0.31
+image1127,what are the colours in the blanket,telephone_cord,purple,0,0.31
+image1244,what is at the left bottom,food_wrapped_on_a_tray,game_table,0,0.31
+image1222,what are hanged on the sofa,bottle_of_liquid,blanket,0,0.31
+image704,how many tissue rolls are there,vegetable,5,0,0.31
+image683,what is the object on the floor close to the room divider,floor,floor_mat,0,0.31
+image1250,what objects shadow is on the wall,hat,decoration_item,0,0.31
+image596,how many chair are,chair,3,0,0.31
+image21,what is to the left of door,bar_of_soap,water_dispenser,0,0.31
+image828,what is found opposite to the table,coffee_table,window,0,0.31
+image1384,what is beneatht he picture,food_wrapped_on_a_tray,picture,0,0.31
+image919,how many drawers are there,drawer_knob,3,0,0.31
+image541,what is on the left side of the cables,bottle_of_hand_wash_liquid,clothes,0,0.31
+image37,what is the object in front of the wall on top of the table left of the big printer,bottle_of_hand_wash_liquid,printer,0,0.31
+image563,what is on the left side of the door,bar_of_soap,refridgerator,0,0.31
+image280,what is right of bed,book,lamp,0,0.31
+image28,what is colour of the sofa,bottle_of_listerine,black,0,0.31
+image957,what is the object close to the wall,hat,clothes,0,0.31
+image706,what is on the wall,food_wrapped_on_a_tray,picture,0,0.31
+image1205,what is on the left side of the blue bowl,bottle_of_hand_wash_liquid,decorative_plate,0,0.31
+image718,what is on the left side of the door,bottle_of_liquid,curtain,0,0.31
+image785,how many empty burners are there,food_wrapped_on_a_tray,3,0,0.31
+image82,what is on the top of the dresser close to the red deoderant,salt_shaker,box,0,0.31
+image1413,what is the colour of the lamp,bottle_of_hand_wash_liquid,white,0,0.31
+image592,what is behind the lamp,hat,window,0,0.31
+image408,what is on the right side of the sink,bar_of_soap,microwave,0,0.31
+image705,what is the colour of the towel,bottle_of_hand_wash_liquid,pink,0,0.31
+image346,what is on the first rack on the shelf,glass_rack,cup,0,0.31
+image1069,what is object on the floor right of the table,bottle_of_listerine,bag,0,0.31
+image500,what near the tap,food_wrapped_on_a_tray,bottle_of_listerine,0,0.31
+image653,what is on the right side of the tap,bottle_of_listerine,cup,0,0.31
+image177,how many pictures are on the wall around the television,pitcher,3,0,0.31
+image7,what are the connecting objects between the spot light that are close to the wall,medal,wire,0,0.31
+image129,what is the red object on the stove,food_wrapped_on_a_tray,tea_kettle,0,0.31
+image380,what is in front of the sofa,bar_of_soap,table,0,0.31
+image389,what is near the papers,soap_box,printer,0,0.31
+image990,what is on the left side of the rack,bottle_of_liquid,mirror,0,0.31
+image1289,how many tables are there,game_table,3,0,0.31
+image1120,how many blinds are there,blinds,2,0,0.31
+image891,what is on the left side of the container,coffee_machine,tissue_roll,0,0.31
+image930,what is in front of the fan,file_stand,book,0,0.31
+image996,what is the largest object,soap_holder,bed,0,0.31
